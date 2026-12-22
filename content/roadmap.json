@@ -1,0 +1,512 @@
+{
+  "courseTitle": "Tự học An ninh mạng 6 tháng",
+  "courseSubtitle": "Lộ trình thực chiến 24 tuần từ số 0 đến sẵn sàng làm việc (SOC / Pentest nền tảng)",
+  "totalWeeks": 24,
+  "totalMonths": 6,
+  "months": [
+    {
+      "id": "month-1",
+      "number": 1,
+      "title": "Nền tảng Hệ thống & Mạng",
+      "summary": "Làm quen tư duy an ninh mạng, sử dụng thành thạo Linux/Windows CLI và hiểu cách mạng máy tính vận hành.",
+      "weeks": [
+        {
+          "id": "week-01",
+          "number": 1,
+          "title": "Nhập môn An ninh mạng & Terminal cơ bản",
+          "goal": "Hiểu mô hình CIA Triad, vai trò Blue/Red Team và thành thạo thao tác cơ bản trên Linux & Windows.",
+          "lessons": [
+            {
+              "id": "w01-d01",
+              "day": 1,
+              "title": "Tổng quan An ninh mạng & Mô hình CIA Triad",
+              "duration": "45 phút",
+              "file": "content/week-01/day-01.md",
+              "status": "ready"
+            },
+            {
+              "id": "w01-d02",
+              "day": 2,
+              "title": "Hệ thống tệp & Phân quyền trên Linux / Windows",
+              "duration": "60 phút",
+              "file": "content/week-01/day-02.md",
+              "status": "ready"
+            },
+            {
+              "id": "w01-d03",
+              "day": 3,
+              "title": "Quản lý tiến trình, dịch vụ & tài khoản người dùng",
+              "duration": "55 phút",
+              "file": "content/week-01/day-03.md",
+              "status": "upcoming"
+            },
+            {
+              "id": "w01-d04",
+              "day": 4,
+              "title": "Tìm kiếm, lọc dữ liệu & đọc log nhanh với grep, awk, find",
+              "duration": "60 phút",
+              "file": "content/week-01/day-04.md",
+              "status": "upcoming"
+            },
+            {
+              "id": "w01-d05",
+              "day": 5,
+              "title": "PowerShell cơ bản cho người quản trị & Blue Team",
+              "duration": "50 phút",
+              "file": "content/week-01/day-05.md",
+              "status": "upcoming"
+            },
+            {
+              "id": "w01-d06",
+              "day": 6,
+              "title": "Thiết lập môi trường Lab ảo hóa an toàn (VM)",
+              "duration": "75 phút",
+              "file": "content/week-01/day-06.md",
+              "status": "upcoming"
+            },
+            {
+              "id": "w01-d07",
+              "day": 7,
+              "title": "Ôn tập tuần 1 & Mini Lab tổng hợp CLI",
+              "duration": "60 phút",
+              "file": "content/week-01/day-07.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-02",
+          "number": 2,
+          "title": "Mô hình OSI, TCP/IP & Địa chỉ IP",
+          "goal": "Nắm chắc đường đi của gói tin, IPv4, Subnetting cơ bản, TCP vs UDP và các cổng mạng phổ biến.",
+          "lessons": [
+            {
+              "id": "w02-d01",
+              "day": 1,
+              "title": "Mô hình OSI & TCP/IP qua ví dụ đời thường",
+              "duration": "50 phút",
+              "file": "content/week-02/day-01.md",
+              "status": "upcoming"
+            },
+            {
+              "id": "w02-d02",
+              "day": 2,
+              "title": "Địa chỉ IP, Subnet Mask & chia mạng con cơ bản",
+              "duration": "60 phút",
+              "file": "content/week-02/day-02.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-03",
+          "number": 3,
+          "title": "Giao thức mạng cốt lõi & Wireshark",
+          "goal": "Đọc hiểu gói tin DNS, HTTP/HTTPS, DHCP, SSH và thực hành bắt gói tin với Wireshark.",
+          "lessons": [
+            {
+              "id": "w03-d01",
+              "day": 1,
+              "title": "Cách DNS, HTTP/HTTPS và TLS hoạt động",
+              "duration": "55 phút",
+              "file": "content/week-03/day-01.md",
+              "status": "upcoming"
+            },
+            {
+              "id": "w03-d02",
+              "day": 2,
+              "title": "Làm quen Wireshark & phân tích lưu lượng cơ bản",
+              "duration": "65 phút",
+              "file": "content/week-03/day-02.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-04",
+          "number": 4,
+          "title": "Quản trị & Bảo mật Linux nâng cao",
+          "goal": "Bảo mật SSH, tường lửa UFW/iptables, theo dõi cronjob và phát hiện bất thường trên Linux.",
+          "lessons": [
+            {
+              "id": "w04-d01",
+              "day": 1,
+              "title": "SSH Key, cấu hình tường lửa UFW & hardening cơ bản",
+              "duration": "60 phút",
+              "file": "content/week-04/day-01.md",
+              "status": "upcoming"
+            },
+            {
+              "id": "w04-d02",
+              "day": 2,
+              "title": "Đọc nhật ký hệ thống /var/log & truy vết đăng nhập",
+              "duration": "60 phút",
+              "file": "content/week-04/day-02.md",
+              "status": "upcoming"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "month-2",
+      "number": 2,
+      "title": "Bảo mật Windows, Mạng & Mật mã học",
+      "summary": "Hiểu sâu Windows/Active Directory cơ bản, cơ chế tường lửa/IDS và nền tảng mã hóa bảo vệ dữ liệu.",
+      "weeks": [
+        {
+          "id": "week-05",
+          "number": 5,
+          "title": "Windows Internals & Event Logs",
+          "goal": "Nắm Registry, dịch vụ Windows và đọc các Event ID quan trọng khi điều tra sự cố.",
+          "lessons": [
+            {
+              "id": "w05-d01",
+              "day": 1,
+              "title": "Kiến trúc Windows, Registry & các tiến trình nhạy cảm",
+              "duration": "55 phút",
+              "file": "content/week-05/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-06",
+          "number": 6,
+          "title": "Active Directory cơ bản",
+          "goal": "Hiểu Domain Controller, LDAP, Kerberos, Group Policy và lý do doanh nghiệp dùng AD.",
+          "lessons": [
+            {
+              "id": "w06-d01",
+              "day": 1,
+              "title": "Tổng quan Active Directory & xác thực Kerberos",
+              "duration": "60 phút",
+              "file": "content/week-06/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-07",
+          "number": 7,
+          "title": "Tường lửa, VPN, IDS/IPS & Phân vùng mạng",
+          "goal": "Hiểu cách thiết kế DMZ, NAT, Proxy, VPN và nguyên lý phát hiện xâm nhập.",
+          "lessons": [
+            {
+              "id": "w07-d01",
+              "day": 1,
+              "title": "So sánh Firewall, IDS/IPS, Proxy & Zero Trust",
+              "duration": "55 phút",
+              "file": "content/week-07/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-08",
+          "number": 8,
+          "title": "Mật mã học ứng dụng & PKI",
+          "goal": "Phân biệt Hashing, Mã hóa đối xứng/bất đối xứng, chữ ký số và chứng chỉ TLS.",
+          "lessons": [
+            {
+              "id": "w08-d01",
+              "day": 1,
+              "title": "Mã hóa, băm mật khẩu (Hashing) & chữ ký số",
+              "duration": "60 phút",
+              "file": "content/week-08/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "month-3",
+      "number": 3,
+      "title": "Tự động hóa & Nền tảng Web",
+      "summary": "Viết script Python/Bash đơn giản phục vụ phân tích bảo mật và hiểu rõ kiến trúc ứng dụng Web.",
+      "weeks": [
+        {
+          "id": "week-09",
+          "number": 9,
+          "title": "Bash Scripting cho công việc hàng ngày",
+          "goal": "Tự động hóa quét log, kiểm tra file và tổng hợp báo cáo nhanh bằng Bash.",
+          "lessons": [
+            {
+              "id": "w09-d01",
+              "day": 1,
+              "title": "Biến, vòng lặp & xử lý tệp trong Bash",
+              "duration": "55 phút",
+              "file": "content/week-09/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-10",
+          "number": 10,
+          "title": "Python cơ bản cho An ninh mạng",
+          "goal": "Đọc/ghi JSON, gửi HTTP request và phân tích file log tự động bằng Python.",
+          "lessons": [
+            {
+              "id": "w10-d01",
+              "day": 1,
+              "title": "Xử lý văn bản, regex & phân tích log bằng Python",
+              "duration": "65 phút",
+              "file": "content/week-10/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-11",
+          "number": 11,
+          "title": "Cơ sở dữ liệu SQL & Bảo mật truy vấn",
+          "goal": "Hiểu SELECT/WHERE/JOIN và cách ứng dụng Web tương tác với cơ sở dữ liệu.",
+          "lessons": [
+            {
+              "id": "w11-d01",
+              "day": 1,
+              "title": "SQL căn bản & nguyên nhân gây lỗ hổng truy vấn",
+              "duration": "60 phút",
+              "file": "content/week-11/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-12",
+          "number": 12,
+          "title": "Kiến trúc Web, Cookie, Session & REST API",
+          "goal": "Hiểu HTTP Header, cơ chế xác thực JWT/Session và công cụ Burp Suite căn bản.",
+          "lessons": [
+            {
+              "id": "w12-d01",
+              "day": 1,
+              "title": "Cách Web xác thực người dùng & soi request bằng DevTools",
+              "duration": "55 phút",
+              "file": "content/week-12/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "month-4",
+      "number": 4,
+      "title": "Bảo mật Web & Đánh giá lỗ hổng",
+      "summary": "Nhận diện, mô phỏng trong Lab hợp pháp và biết cách vá các lỗ hổng phổ biến theo OWASP Top 10.",
+      "weeks": [
+        {
+          "id": "week-13",
+          "number": 13,
+          "title": "OWASP Top 10 (Phần 1): Broken Access Control & Injection",
+          "goal": "Hiểu bản chất IDOR, SQL Injection và cách phòng chống bằng Prepared Statements.",
+          "lessons": [
+            {
+              "id": "w13-d01",
+              "day": 1,
+              "title": "IDOR & phân quyền lỏng lẻo trong ứng dụng Web",
+              "duration": "60 phút",
+              "file": "content/week-13/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-14",
+          "number": 14,
+          "title": "OWASP Top 10 (Phần 2): XSS, CSRF & SSRF",
+          "goal": "Phân biệt các lỗ hổng phía client/server và kỹ thuật escape, CSP, CSRF token.",
+          "lessons": [
+            {
+              "id": "w14-d01",
+              "day": 1,
+              "title": "XSS hoạt động ra sao & cách chặn bằng Encoding/CSP",
+              "duration": "60 phút",
+              "file": "content/week-14/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-15",
+          "number": 15,
+          "title": "Thu thập thông tin & Rà quét mạng hợp pháp (Nmap)",
+          "goal": "Thành thạo quy trình reconnaissance trong môi trường Lab được cấp phép.",
+          "lessons": [
+            {
+              "id": "w15-d01",
+              "day": 1,
+              "title": "Quét cổng, nhận diện dịch vụ & đọc kết quả Nmap",
+              "duration": "60 phút",
+              "file": "content/week-15/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-16",
+          "number": 16,
+          "title": "Quản lý lỗ hổng & Đánh giá rủi ro (CVSS / CVE)",
+          "goal": "Biết cách phân loại mức độ nghiêm trọng và ưu tiên vá lỗi cho hệ thống.",
+          "lessons": [
+            {
+              "id": "w16-d01",
+              "day": 1,
+              "title": "Đọc hiểu CVE, chấm điểm CVSS & viết báo cáo vá lỗi",
+              "duration": "50 phút",
+              "file": "content/week-16/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "month-5",
+      "number": 5,
+      "title": "Giám sát SOC & Phản ứng sự cố",
+      "summary": "Đóng vai chuyên viên Blue Team: thu thập log, viết luật phát hiện, săn mối đe dọa và xử lý sự cố.",
+      "weeks": [
+        {
+          "id": "week-17",
+          "number": 17,
+          "title": "Vận hành SOC & Hệ thống SIEM",
+          "goal": "Hiểu quy trình cảnh báo Tier 1/2/3, tương quan log và làm quen truy vấn SIEM.",
+          "lessons": [
+            {
+              "id": "w17-d01",
+              "day": 1,
+              "title": "Một ngày làm việc của SOC Analyst & kiến trúc SIEM",
+              "duration": "55 phút",
+              "file": "content/week-17/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-18",
+          "number": 18,
+          "title": "Cyber Kill Chain & Khung MITRE ATT&CK",
+          "goal": "Ánh xạ hành vi tấn công vào chiến thuật/kỹ thuật để xây dựng phòng thủ chủ động.",
+          "lessons": [
+            {
+              "id": "w18-d01",
+              "day": 1,
+              "title": "Đọc hiểu ma trận MITRE ATT&CK cho người mới",
+              "duration": "55 phút",
+              "file": "content/week-18/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-19",
+          "number": 19,
+          "title": "Phân tích Phishing & Mã độc tĩnh cơ bản",
+          "goal": "Đọc header email lừa đảo, kiểm tra hash/IOC và nhận diện dấu hiệu mã độc an toàn.",
+          "lessons": [
+            {
+              "id": "w19-d01",
+              "day": 1,
+              "title": "Giải phẫu email lừa đảo & kiểm tra URL/tệp nghi ngờ",
+              "duration": "60 phút",
+              "file": "content/week-19/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-20",
+          "number": 20,
+          "title": "Quy trình Phản ứng sự cố (Incident Response)",
+          "goal": "Áp dụng vòng đời chuẩn NIST để cô lập, khắc phục và rút kinh nghiệm sau sự cố.",
+          "lessons": [
+            {
+              "id": "w20-d01",
+              "day": 1,
+              "title": "6 bước xử lý sự cố an ninh mạng theo NIST",
+              "duration": "55 phút",
+              "file": "content/week-20/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "month-6",
+      "number": 6,
+      "title": "Cloud Security, Dự án cuối khóa & Nghề nghiệp",
+      "summary": "Hoàn thiện tư duy bảo mật đám mây, làm đồ án thực chiến (portfolio) và chuẩn bị phỏng vấn.",
+      "weeks": [
+        {
+          "id": "week-21",
+          "number": 21,
+          "title": "Bảo mật Cloud căn bản (IAM & Misconfiguration)",
+          "goal": "Hiểu mô hình trách nhiệm chung, nguyên tắc quyền tối thiểu và cấu hình bucket an toàn.",
+          "lessons": [
+            {
+              "id": "w21-d01",
+              "day": 1,
+              "title": "Shared Responsibility Model & quản lý quyền IAM",
+              "duration": "55 phút",
+              "file": "content/week-21/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-22",
+          "number": 22,
+          "title": "Container & DevSecOps cơ bản",
+          "goal": "Quét lỗ hổng image Docker, quản lý secrets và tích hợp kiểm tra bảo mật sớm.",
+          "lessons": [
+            {
+              "id": "w22-d01",
+              "day": 1,
+              "title": "Nguyên tắc bảo mật Docker & tránh lộ khóa API",
+              "duration": "55 phút",
+              "file": "content/week-22/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-23",
+          "number": 23,
+          "title": "Đồ án tổng hợp: Xây dựng Mini Home Lab & Điều tra sự cố",
+          "goal": "Kết nối kiến thức mạng, Linux, log và viết báo cáo điều tra hoàn chỉnh.",
+          "lessons": [
+            {
+              "id": "w23-d01",
+              "day": 1,
+              "title": "Triển khai bài Lab tổng hợp & lập báo cáo sự cố",
+              "duration": "90 phút",
+              "file": "content/week-23/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        },
+        {
+          "id": "week-24",
+          "number": 24,
+          "title": "Tổng kết, Portfolio & Chuẩn bị phỏng vấn",
+          "goal": "Hệ thống hóa kiến thức, hoàn thiện CV/GitHub và định hướng chứng chỉ tiếp theo.",
+          "lessons": [
+            {
+              "id": "w24-d01",
+              "day": 1,
+              "title": "Đóng gói dự án cá nhân & bộ câu hỏi phỏng vấn nền tảng",
+              "duration": "60 phút",
+              "file": "content/week-24/day-01.md",
+              "status": "upcoming"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
